@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <script>
+        function f1()
+        {
+            alert("Font size changed to Large");
+            let mypara=document.getElementsByTagName("p");
+            mypara[0].style.fontSize="40px";
+            let username=document.getElementById("username")
+            mypara[0].innerText+=username.value;
+        }
+        function f2()
+        {
+            alert("Font size changed to Normal");
+            let mypara=document.getElementsByTagName("p");
+            mypara[0].style.fontSize="20px";
+        }
+        function f3()
+        {
+            alert("Font size changed to Small");
+            let mypara=document.getElementsByTagName("p");
+            mypara[0].style.fontSize="10px";
+        }
+    </script>
+</head>
+<body>
+    <input type="text" name="" id="username" placeholder="Enter your name">
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur in placeat repellendus. Rerum ratione architecto mollitia vero temporibus cum facere quos tenetur ipsa? Dignissimos adipisci, assumenda aliquid accusamus fuga quos modi fugit quasi, sit, odio ad corporis quidem vel amet?</p><br>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. At perspiciatis maxime repudiandae sed, saepe pariatur ipsa neque ullam cum consequuntur. Facilis voluptas quod, eius voluptates recusandae maxime deserunt maiores veritatis dolore explicabo nobis nisi quos enim est! Dicta, id cumque?</p> <br>
+    <button onclick="f1()">Large</button>
+    <button onclick="f2()">Normal</button>
+    <button onclick="f3()">Small</button>
+</body>
+</html>

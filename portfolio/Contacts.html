@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *
+        {
+            padding: 0;
+            margin: 0;
+        }
+        #top
+        {
+            background-color: aquamarine;
+            width: 100%;
+            float: left;            
+        }
+        
+        #left
+        {
+            margin: 20px;
+            float: left;
+        }
+        #right
+        {
+            margin: 20px;
+            float: right;
+            text-align: right;
+            margin-right: 150px;
+            margin-top: 35px;
+        }
+        #right a
+        {
+            padding: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            color: black;
+        }
+
+        #box
+        {
+            width: 850px;
+            height: 300px;
+            border: solid 1px red;
+            padding-left: 100px;
+            float: left;
+        }
+
+        #container
+        {
+            width: 80%;
+            float: left;
+            margin-left: 140px;
+            margin-top: 70px;
+            
+        }
+
+        #container h2
+        {
+            text-align: center;
+        }
+      
+        #inner-container
+        {
+        float: left;
+        margin-top: 50px;
+        width: 100%;
+        }
+
+
+        #leftbox
+        {
+        padding: 20px;
+        float: left;
+        width: 420px;
+        }  
+
+        form
+        {
+            
+            padding: 25px;
+        }
+        
+        input, textarea, button
+        {
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 5px;
+            border: solid 1px gray;
+            width: 300px;
+        }
+
+        button
+        {
+            background-color: indianred;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #rightbox
+        {
+        float: left;
+        padding-top: 400px;
+        padding: 20px;
+        margin-left: 100px;
+        }
+
+        #rightbox img
+        {
+            cursor: pointer;
+        }
+        
+    #rightbox img:hover
+        {
+        background-color: lightgray;
+        transform: scale(1.1);
+        box-shadow: 0px 0px 8px gray;
+        }
+
+        button:hover
+        {
+        background-color: darkred;
+        color: white;
+        transform: scale(1.05);
+        transition: 0.3s;
+        }
+        .showhide
+        {
+            cursor: pointer;
+            position: relative;
+            float: left;
+            top: -40px;
+            left: 310px;
+        }
+        input
+        {
+            float: left;
+        }
+
+    </style>
+    <title>Python Developer</title>
+</head>
+<body>
+    <div id="top">
+        <div id="left">
+            <h2>Shaique Ansari</h2>
+            <p>Python Developer</p>
+        </div>
+
+        <div id="right">
+            <a href="index.html">Home</a>
+            <a href="Skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="Clients.html">Clients</a>
+            <a href="Contacts.html">Contact</a>
+        </div>
+    </div>
+
+    <div id="container">
+        <h2>Contact Us</h2>
+        <div id="inner-container">
+            <div id="leftbox">
+                <form>
+                    <input type="text" name="" id="user" placeholder="Enter your name:" required> <br>
+                    <input type="email" name="" id="email" placeholder="abc@gmail.com" required> <br>
+                    <input type="password" name="" id="pass1" placeholder="Enter your password:" required>
+                    <img src="Images/show.png" alt="" width="25px" id="sh1" class="showhide" onclick="f2()">
+                    <br>
+                    <input type="password" name="" id="pass2" placeholder="Re-enter your password:" required>
+                    <img src="Images/show.png" alt="" id="sh2" width="25px" class="showhide" onclick="f3()">
+                    <br>
+                    <input type="number" name="" id="mobile" placeholder="Enter your mobile number:" required> <br>
+                    <textarea name="message" id="message" cols="22" rows="4" placeholder="Write your comments here!" required></textarea> <br>
+                    <input type="submit" name="" id="submit" value="Register" onclick="f1()">
+                </form>
+            </div>
+            
+            
+            <div id="rightbox">
+                <table cellspacing="10">
+                    <tr>
+                        <td><img src="images/location.png" alt="" width="40"></td>
+                        <td>H no 3,Sharp Complex, Old agra road, Malegaon <br>
+                        Dist. Nasik, India
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="images/whatsapp.png" alt="" width="40">
+                        </td>
+                        <td>
+                            +91:8983551263
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img src="images/instagram (2).png" alt="" width="40">
+                        </td>
+                        <td>
+                            iamshq
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="Images/facebook-icon-black-png-25.jpg" alt="" width="40">
+                        </td>
+                        <td>
+                            Shaique Ansari
+                        </td>
+
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+    </div>
+    <script>
+        function f1()
+        {
+            /*
+       
+       
+        let pass1=document.getElementById("pass1").value;
+        let pass2=document.getElementById("pass2").value;
+        let mobile=document.getElementById("mobile").value;
+        let message=document.getElementById("message").value;
+        let answer=""
+        */
+        let username=document.getElementById("user").value;
+        let email=document.getElementById("email").value;
+        let pass1=document.getElementById("pass1").value;
+        let pass2=document.getElementById("pass2").value;
+        let mobile=document.getElementById("mobile").value;
+        let message=document.getElementById("message").value;
+        
+        alert("User Name:"+message);
+
+        if(username==""||email==""||mobile==""||message==""||pass1==""||pass2=="")
+            {
+                alert("Please Enter All Data");
+            }
+            else
+            {
+               alert("Ok");
+               
+            }
+        }
+        
+       function f2()
+        {
+
+            let pass1=document.getElementById("pass1")
+            if(pass1.type=="password")
+            {
+                pass1.type="text"   
+                document.getElementById("sh1").src="images/hidden (1).png";
+            }
+            else
+            {
+                pass1.type="password"
+                document.getElementById("sh1").src="Images/show.png";
+            }  
+        }
+        function f3()
+        {
+            let pass2=document.getElementById("pass2")
+            if(pass2.type=="password")
+            {
+                pass2.type="text"
+                document.getElementById("sh2").src="images/hidden (1).png"
+            }
+            else
+            {
+                pass2.type="password"
+                document.getElementById("sh2").src="Images/show.png"
+            }
+        }
+    </script>    
+</body>
+</html>
